@@ -14,6 +14,6 @@
     "postdelegate posts",
     "postdelegate calendar"
   ],
-  "logo": "assets/logo.svg",
+  "logo": "assets/icon.png",
   "repository": "https://github.com/khanjer496-alt/postdelegate-plugin"
 }
