@@ -31,18 +31,16 @@ The plugin connects to `https://app.postdelegate.com` for MCP and OAuth. The ski
 
 ## Install
 
-These commands work once this folder is published as the root of a public repository. Replace `OWNER/REPO` with that repository.
-
-Claude Code:
+Add the [PostDelegate marketplace](https://github.com/khanjer496-alt/postdelegate-plugin) and install the plugin from your terminal.
 
 ```bash
-claude plugin marketplace add OWNER/REPO
+claude plugin marketplace add khanjer496-alt/postdelegate-plugin
 claude plugin install postdelegate@postdelegate
 ```
 
-Then run `/mcp` in Claude Code and sign in to the `postdelegate` server.
+Open Claude Code, run `/mcp`, and select the PostDelegate server to sign in and choose your workspace.
 
-To try it from a checkout without installing: `claude --plugin-dir ./integrations/postdelegate-plugin`.
+To try the plugin without installing, run `claude --plugin-dir .` from this repository's root.
 
 **Cursor** uses the root [`mcp.json`](mcp.json) to sign in to `https://app.postdelegate.com/mcp-oauth-dynamic`. If you already installed the server, update its URL and reconnect it in Cursor.
 
@@ -57,7 +55,7 @@ Grok Build: open a pull request to [xai-org/plugin-marketplace](https://github.c
   "category": "productivity",
   "source": {
     "source": "url",
-    "url": "https://github.com/OWNER/REPO.git",
+    "url": "https://github.com/khanjer496-alt/postdelegate-plugin.git",
     "sha": "FULL_40_CHARACTER_COMMIT_SHA"
   },
   "homepage": "https://postdelegate.com/docs/mcp",
