@@ -16,7 +16,7 @@
     "postdelegate posts",
     "postdelegate calendar"
   ],
-  "icon": "./assets/icon.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://postdelegate.com/docs/mcp",
   "supportUrl": "https://postdelegate.com/support",
   "privacyPolicyUrl": "https://app.postdelegate.com/legal/privacy/",
